@@ -1,0 +1,12 @@
+# secrets: API keys live in .env, never in code or docs
+.env
+.env.*
+!.env.example
+
+# dependencies and build output
+node_modules/
+__pycache__/
+.venv/
+
+# Local design tooling artifacts
+/.impeccable/

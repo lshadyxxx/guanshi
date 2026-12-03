@@ -1,0 +1,77 @@
+/* guanshi v2 · app shell, rail, topbar, meters, plan strip, demo controls */
+.app { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); min-height: 100vh; }
+.main { min-width: 0; outline: none; }
+.skip { position: absolute; left: 8px; top: -60px; z-index: 100; background: var(--ink); color: #fff; padding: 8px 12px; border-radius: var(--r); }
+.skip:focus { top: 8px; }
+
+.rail { position: sticky; top: 0; height: 100vh; background: var(--ink); color: #fff; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 14px; z-index: 30; }
+.mark { display: grid; place-items: center; width: 38px; height: 38px; margin-bottom: 14px; border: 2px solid #fff; color: #fff; text-decoration: none; font: 900 14px/1 var(--num); font-stretch: 80%; letter-spacing: .02em; }
+.rail a.nav { width: 60px; padding: 8px 0 6px; border-radius: var(--r); display: grid; justify-items: center; gap: 3px; color: #A9AAA4; text-decoration: none; font-size: 11px; font-weight: 700; }
+.rail a.nav svg { width: 20px; height: 20px; }
+.rail a.nav:hover { color: #fff; background: #242423; }
+.rail a.nav[aria-current="page"] { color: #fff; background: #2E2E2C; }
+.rail :focus-visible { outline-color: #fff; }
+.rail .foot { margin-top: auto; display: grid; justify-items: center; gap: 8px; }
+.avatar { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #3A3A38; color: #fff; font-size: 12px; font-weight: 800; }
+
+.tabbar { display: none; }
+
+.topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 16px; min-height: 76px; padding: 10px 24px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.topbar .back { display: none; }
+.ttl { min-width: 0; }
+.ttl .line1 { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.ttl .tt { margin: 0; font-size: 24px; font-weight: 900; letter-spacing: -.02em; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ttl .sub { color: var(--muted); font-size: 13px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tools { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+
+.jump { position: relative; }
+.jump input { width: 168px; height: 36px; border: 1px solid var(--control-line); border-radius: var(--r); padding: 0 10px; font-size: 13px; background: var(--surface); }
+.jump input:focus { outline: 2px solid var(--ink); outline-offset: 0; }
+.jump .err { position: absolute; top: 40px; left: 0; white-space: nowrap; font-size: 12px; color: var(--err); font-weight: 700; background: var(--surface); padding: 2px 6px; border: 1px solid #E8B4AE; border-radius: 4px; }
+
+.meters { display: flex; gap: 14px; border: 0; background: none; padding: 4px 6px; border-radius: var(--r); text-align: left; }
+.meters:hover { background: var(--ground); }
+.meter { width: 136px; display: grid; gap: 5px; font-size: 12px; color: var(--muted); }
+.meter .top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.meter b { font-size: 16px; color: var(--ink); }
+.meter .track { height: 4px; background: var(--ground-2); }
+.meter .track i { display: block; height: 4px; background: var(--ink); transition: width .3s var(--ease); }
+.meter.plan .track i { background: var(--plan); }
+
+.strip { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 6px 24px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 13px; }
+.strip .pv { color: var(--plan); font-weight: 900; white-space: nowrap; }
+.strip ol { display: flex; gap: 6px; flex-wrap: wrap; }
+.st { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.st .n { font: 800 12px/1 var(--num); font-stretch: 80%; }
+.st.draft { border-style: dashed; border-color: var(--plan-line); color: var(--plan); }
+.st.done { border-color: var(--plan); color: var(--plan); }
+.st.now { background: var(--plan); border-color: var(--plan); color: #fff; }
+.st.skip { text-decoration: line-through; }
+.strip .note { margin-left: auto; color: var(--muted); white-space: nowrap; }
+
+.ledger { margin-top: 10px; display: grid; }
+.ledger div { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line-2); font-size: 13px; }
+.ledger dt { color: var(--ink-2); }
+.ledger dd { font-weight: 700; text-align: right; }
+.ledger .num { font-size: 15px; }
+.ledger-note { margin-top: 10px; font-size: 12px; color: var(--muted); }
+
+.demo-fab { position: fixed; left: 8px; bottom: 62px; z-index: 60; width: 56px; display: grid; justify-items: center; gap: 2px; padding: 6px 0 5px; border: 1px dashed #8A8B84; border-radius: var(--r); background: transparent; color: #C9CAC4; font-size: 11px; font-weight: 700; }
+.demo-fab:hover { background: #242423; color: #fff; }
+.demo-fab:focus-visible { outline-color: #fff; }
+.demo-fab svg { width: 16px; height: 16px; }
+.demo-panel { position: fixed; left: calc(var(--rail) + 10px); bottom: 14px; z-index: 61; width: 300px; background: #F7F7F3; border: 1px dashed var(--ink-2); border-radius: 8px; box-shadow: var(--shadow); padding: 14px; }
+.demo-panel h2 { font-size: 13px; font-weight: 800; }
+.demo-panel p { margin-top: 3px; font-size: 12px; color: var(--muted); }
+.demo-panel .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
+.demo-panel .grid .btn { justify-content: flex-start; }
+.demo-panel .speed { display: flex; gap: 6px; align-items: center; margin-top: 10px; font-size: 12px; }
+.demo-panel .speed .btn[aria-pressed="true"] { background: var(--ink); color: #fff; }
+
+.page-wrap { padding: 28px 32px 64px; }
+.placeholder { max-width: 640px; margin: 64px auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 28px; }
+.placeholder h1 { font-size: 22px; font-weight: 900; }
+.placeholder p { margin-top: 8px; color: var(--ink-2); }
+.placeholder ul { margin-top: 12px; display: grid; gap: 6px; }
+.placeholder li { padding-left: 14px; position: relative; color: var(--ink-2); }
+.placeholder li::before { content: ""; position: absolute; left: 0; top: .7em; width: 6px; height: 2px; background: var(--ink); }

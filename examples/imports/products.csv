@@ -1,0 +1,4 @@
+synthetic,marketplace,asin,parent_asin,title,brand,price,currency,rating,rating_count,review_count,observed_at,source_url
+true,amazon_us,B0PJA00001,B0PJP00001,Synthetic Fountain A White,Synthetic A,39.90,USD,4.3,1200,,2026-11-07T00:00:00Z,
+true,amazon_us,B0PJA00002,B0PJP00001,Synthetic Fountain A Black,Synthetic A,49.90,USD,,,,2026-11-07T00:00:00Z,
+true,amazon_us,B0PJB00001,,Synthetic Fountain B,Synthetic B,44.90,USD,4.1,,,2026-11-07T00:00:00Z,

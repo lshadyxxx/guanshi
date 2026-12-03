@@ -1,0 +1,2 @@
+# Keep the checked bytes for scripts loaded with Subresource Integrity.
+designs/p1-workbench-v2-20261110/vendor/*.js -text

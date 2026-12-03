@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-10T15:08:40.542Z",
+  "base": "http://127.0.0.1:4312/p1-workbench-v2-20261110/index.html",
+  "passed": 34,
+  "total": 34,
+  "errors": [],
+  "results": [
+    {
+      "name": "create: submit is blocked until 3 products and an objective",
+      "ok": true
+    },
+    {
+      "name": "create: non-US Amazon link is rejected with a reason",
+      "ok": true
+    },
+    {
+      "name": "create: duplicate ASINs are merged",
+      "ok": true
+    },
+    {
+      "name": "create: sample CSV import shows preview and CSV gaps",
+      "ok": true
+    },
+    {
+      "name": "create: sample fills three stubs and submits to planning",
+      "ok": true
+    },
+    {
+      "name": "plan: awaiting confirmation after planning",
+      "ok": true
+    },
+    {
+      "name": "plan: lowering budget remaps panel rows to expected gaps",
+      "ok": true
+    },
+    {
+      "name": "plan: panel cap count follows the budget (计划取得 n / 8)",
+      "ok": true
+    },
+    {
+      "name": "plan: edits change the confirm label to v2 and list changes",
+      "ok": true
+    },
+    {
+      "name": "plan: undo restores v1",
+      "ok": true
+    },
+    {
+      "name": "plan: replan popover keeps focus inside and Escape returns it",
+      "ok": true
+    },
+    {
+      "name": "run: confirm starts execution and fills rows in place",
+      "ok": true
+    },
+    {
+      "name": "run: new gaps carry a sticker until the gap tab is viewed",
+      "ok": true
+    },
+    {
+      "name": "run: jump field opens evidence by code",
+      "ok": true
+    },
+    {
+      "name": "run: scope change pauses and approval creates plan v2",
+      "ok": true
+    },
+    {
+      "name": "run: reaches done with report entry, no auto-navigation",
+      "ok": true
+    },
+    {
+      "name": "report: six sections in fixed order",
+      "ok": true
+    },
+    {
+      "name": "report: evidence code shows source in the margin",
+      "ok": true
+    },
+    {
+      "name": "report: scroll-spy follows the reader back up",
+      "ok": true
+    },
+    {
+      "name": "report: no kicker line above the report title",
+      "ok": true
+    },
+    {
+      "name": "report: headings use the self-hosted GS Head face",
+      "ok": true
+    },
+    {
+      "name": "report: evidence locators wrap only before \"/\" or at a space",
+      "ok": true
+    },
+    {
+      "name": "report: review topic denominators come from analysed sample",
+      "ok": true
+    },
+    {
+      "name": "report: Markdown export carries the synthetic marker",
+      "ok": true
+    },
+    {
+      "name": "report: JSON export parses and is marked synthetic",
+      "ok": true
+    },
+    {
+      "name": "demo: cancel goes through cancelling to cancelled",
+      "ok": true
+    },
+    {
+      "name": "desktop: no horizontal page overflow",
+      "ok": true
+    },
+    {
+      "name": "390px: create keeps the synthetic label and the composer grows with its text",
+      "ok": true
+    },
+    {
+      "name": "390px: report evidence sheet opens, Escape closes and returns focus",
+      "ok": true
+    },
+    {
+      "name": "390px: workspace product switcher shows one panel at a time",
+      "ok": true
+    },
+    {
+      "name": "390px: workbench keeps the synthetic label and the jump field",
+      "ok": true
+    },
+    {
+      "name": "390px: workbench has no horizontal page overflow",
+      "ok": true
+    },
+    {
+      "name": "390px: report topbar keeps the jump field and synthetic label",
+      "ok": true
+    },
+    {
+      "name": "390px: report has no horizontal page overflow",
+      "ok": true
+    }
+  ]
+}
